@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PP&L Butcher Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/WelcomeAsset 3@2x-8.png" style="width: 50px;" alt="">
+
+            
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+
+        <div class="navlinks" id="navlinks">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+            <a href="#order">Order</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="hero" id="home">
+            <h1>Fresh Meat, Trusted Quality, Local Service</h1>
+            <p>PP&L Butcher Shop provides fresh beef, pork, chicken, and custom cuts
+                for families, restaurants, and events in Bonamoussadi, Douala.
+            </p>
+            <p>
+                Fast ordering, quality service, and reliable delivery. Experience the best in local meat today!
+            </p>
+            
+            <a href="#order" class="btn">Order Now</a>
+ 
+        </div>
+
+        <div class="section-box">
+            <h2>Why Choose PP&L</h2>
+            <div class="product-grid">
+                <div class="product-card">Fresh Daily Supply</div>
+                <div class="product-card">Clean Preparation</div>
+                <div class="product-card">Custom Cuts</div>
+                <div class="product-card">Fast WhatsApp Ordering</div>
+            </div>
+        </div>
+
+        <img
+            src="images/IMG-20260415-WA0032.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YnV0Y2hlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            alt="Fresh meat display at a butcher shop"
+            class="shop-image"
+        />
+
+        
+        <div class="section-box" id="products">
+            <h2>Our Products</h2>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>Beef</h3>
+                    <p>Fresh premium beef cuts</p>
+                    <p><strong>From 3500 XAF/kg</strong></p>
+                </div>
+
+                <div class="product-card">
+                    <h3>Pork</h3>
+                    <p>Fresh pork cuts</p>
+                    <p><strong>From 2500 XAF/kg</strong></p>
+                </div>
+                <div class="product-card">
+                    <h3>Chicken</h3>
+                    <p>Fresh chicken cuts</p>
+                    <p><strong>From 1500 XAF/kg</strong></p>
+                </div>
+                <div class="product-card">
+                    <h3>Custom Cuts</h3>
+                    <p>Specialty meat preparations</p>
+                    <p><strong>From 4000 XAF/kg</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-box" id="contact">
+            <h2>Contact Us:</h2>
+            <p>Email: <a href="mailto:ppl@gmail.com">ppl@gmail.com</a></p>
+            <p>Phone / WhatsApp: <a href="https://wa.me/237680790646" target="_blank">+237 680 790 646 </a></p>
+            <p>Address: Bonamoussadi, Douala, Cameroon</p>
+            <p> <a href="https://maps.google.com/?q=Bonamoussadi,+Douala,+Cameroon" target="_blank">
+                    View Location on Google Maps
+                </a>
+            </p>    
+        </div>
+
+        <div class="section-box" id="hours">
+            <h2>Business Hours:</h2>
+            <p>Monday - Saturday: 8:00 AM - 9:00 PM</p>
+            <p>Sunday: 8:00 AM - 2:00 PM</p>
+        </div>
+
+        <div class="section-box" id="service">
+            <h2>Why Customers Choose Us</h2>
+            <p>Fresh daily meat selection</p>
+            <p>Clean and careful preparation</p>
+            <p>Custom cuts for home cooking, parties, and business needs</p>
+            <p>Easy ordering through WhatsApp</p>
+        </div>
+
+        <div class="section-box" id="order">
+            <h2>Place an Order</h2>
+            <form id="order-form">
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" required>
+                <p class="field-error" id="name-error"></p><br>
+
+                <label for="phone">Phone Number</label><br>
+                <input type="tel" id="phone" name="phone" required>
+                <p class="field-error" id="phone-error"></p><br>
+
+                <label for="product">Product</label><br>
+                <select id="product" name="product" required>
+                    <option value="">Select a product</option>
+                    <option value="Beef">Beef</option>
+                    <option value="Pork">Pork</option>
+                    <option value="Chicken">Chicken</option>
+                    <option value="Custom Cuts">Custom Cuts - From 4000 XAF/kg</option>
+                </select>
+                <p class="field-error" id="product-error"></p><br>  
+
+                <label for="quantity">Quantity (kg):</label><br>
+                <input type="number" id="quantity" name="quantity" min="1" step="0.5" required>
+                <p class="field-error" id="quantity-error"></p><br>
+
+                <label for="message">Order Details</label><br>
+                <textarea id="message" name="message" rows="4" placeholder="Any special requests or notes..."></textarea>
+
+                <p id="message-count" class="message-count">0 characters</p>
+
+                <button type="submit" class="btn" id="submit-btn" disabled>Submit Order</button>
+
+
+
+            </form>
+
+           <p id="success-message" class="success-message">
+    Your order has been received! We will contact you soon.
+</p>
+        </div>
+    </div>
+
+    
+
+<footer class="footer">
+    <p>&copy; 2026 PP&L Butcher Shop. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+
+</html>
